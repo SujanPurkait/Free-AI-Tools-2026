@@ -37,7 +37,8 @@
 | [Google Gemini](https://gemini.google.com) 🆓 | Yes | Google ecosystem, multimodal |
 | [Perplexity](https://www.perplexity.ai) 🆓 | Yes | Search with cited sources |
 | [DeepSeek](https://chat.deepseek.com) 🆓 | Yes | Strong reasoning, low cost |
-| [Microsoft Copilot](https://copilot.microsoft.com) 🆓 | Yes | Office + web answers |
+| [Microsoft Copilot](https://copilot.microsoft.com) 🆓 | Yes | Office + web answers  |
+| [Seb AI](https://sebaioffical.lovable.app)🆓 | Yes, no sign-up | Free AI chat |
 
 ## 💻 Coding Assistants
 
